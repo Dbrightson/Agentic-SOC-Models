@@ -1,0 +1,10 @@
+{
+  "agent": "triage",
+  "epochs": 2,
+  "batch_size": 4,
+  "learning_rate": 0.0002,
+  "num_samples": 200,
+  "num_parameters": 4815532,
+  "best_val_loss": Infinity,
+  "trained_at": "2026-01-30T08:53:23.941977"
+}

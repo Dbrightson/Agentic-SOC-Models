@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-01-30T08:54:50.765020",
+  "agents_trained": [
+    "triage",
+    "threat_intel"
+  ],
+  "results": [
+    {
+      "status": "success",
+      "agent": "triage",
+      "best_val_loss": Infinity,
+      "final_train_loss": 0.0,
+      "output_dir": "models\\triage"
+    },
+    {
+      "status": "success",
+      "agent": "threat_intel",
+      "best_val_loss": Infinity,
+      "final_train_loss": 0.0,
+      "output_dir": "models\\threat_intel"
+    }
+  ]
+}

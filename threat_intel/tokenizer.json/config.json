@@ -1,0 +1,19 @@
+{
+  "vocab_size": 32000,
+  "max_length": 2048,
+  "pad_token": "<PAD>",
+  "unk_token": "<UNK>",
+  "bos_token": "<BOS>",
+  "eos_token": "<EOS>",
+  "mask_token": "<MASK>",
+  "sep_token": "<SEP>",
+  "ioc_token": "<IOC>",
+  "alert_token": "<ALERT>",
+  "action_token": "<ACTION>",
+  "entity_token": "<ENTITY>",
+  "timestamp_token": "<TIME>",
+  "severity_token": "<SEV>",
+  "lowercase": false,
+  "min_frequency": 2,
+  "agent_type": "threat_intel"
+}

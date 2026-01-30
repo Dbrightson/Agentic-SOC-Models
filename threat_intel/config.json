@@ -1,0 +1,10 @@
+{
+  "agent": "threat_intel",
+  "epochs": 2,
+  "batch_size": 4,
+  "learning_rate": 0.0001,
+  "num_samples": 200,
+  "num_parameters": 105811487,
+  "best_val_loss": Infinity,
+  "trained_at": "2026-01-30T08:54:50.717315"
+}

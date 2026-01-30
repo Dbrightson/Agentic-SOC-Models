@@ -1,0 +1,10 @@
+{
+  "agent": "detection",
+  "epochs": 2,
+  "batch_size": 1,
+  "learning_rate": 0.0002,
+  "num_samples": 500,
+  "num_parameters": 4512902,
+  "best_val_loss": Infinity,
+  "trained_at": "2026-01-30T05:05:29.714515"
+}
